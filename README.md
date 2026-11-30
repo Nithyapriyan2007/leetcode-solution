@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
+| [0552-student-attendance-record-ii](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0552-student-attendance-record-ii) |
 | [0629-k-inverse-pairs-array](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0629-k-inverse-pairs-array) |
 ## Backtracking
 |  |
