@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0146-lru-cache) |
 | [0496-next-greater-element-i](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0496-next-greater-element-i) |
 ## Two Pointers
 |  |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0147-insertion-sort-list) |
 ## Recursion
 |  |
@@ -266,4 +268,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0416-partition-equal-subset-sum) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
