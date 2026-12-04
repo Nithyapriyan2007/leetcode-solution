@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0287-find-the-duplicate-number](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0287-find-the-duplicate-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0551-student-attendance-record-i) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2288-apply-discount-to-prices](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/2288-apply-discount-to-prices) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
