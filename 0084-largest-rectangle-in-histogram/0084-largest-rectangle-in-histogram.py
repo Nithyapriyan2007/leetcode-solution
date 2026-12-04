@@ -1,18 +1,19 @@
 class Solution:
-    def largestRectangleArea(self, heights: List[int]) -> int:
-        stack = [-1]
+    def largestRectangleArea(self, heights: list[int]) -> int:
+        stack: list[int] = []  # stores indices with non-decreasing heights
         max_area = 0
+        n = len(heights)
 
-        for i in range(len(heights)):
-            while stack[-1] != -1 and heights[i] <= heights[stack[-1]]:
-                height = heights[stack.pop()]
-                width = i - stack[-1] - 1
+        for i in range(n + 1):
+            curr_height = heights[i] if i < n else 0
+
+            while stack and curr_height < heights[stack[-1]]:
+                top_idx = stack.pop()
+                height = heights[top_idx]
+                left_boundary = stack[-1] if stack else -1
+                width = i - left_boundary - 1
                 max_area = max(max_area, height * width)
+
             stack.append(i)
-        
-        while stack[-1] != -1:
-            height = heights[stack.pop()]
-            width = len(heights) - stack[-1] - 1
-            max_area = max(max_area, height * width)
-        
+
         return max_area
