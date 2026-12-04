@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0682-baseball-game) |
 | [0733-flood-fill](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0733-flood-fill) |
+| [1901-find-a-peak-element-ii](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0287-find-the-duplicate-number) |
+| [1901-find-a-peak-element-ii](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0079-word-search) |
 | [0733-flood-fill](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0733-flood-fill) |
+| [1901-find-a-peak-element-ii](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
