@@ -1,12 +1,14 @@
 class Solution:
     def discountPrices(self, sentence: str, discount: int) -> str:
-        s = sentence.split() 
-        m = discount / 100 
-        for i,word in enumerate(s):
-            if word[0] == "$" and word[1:].isdigit(): 
-                num = int(word[1:]) * (1-m)
-                w = "$" + "{:.2f}".format(num) 
-                s[i] = w 
-        
-        return " ".join(s) 
-		
+        factor = (100 - discount) / 100
+        result = []
+
+        for word in sentence.split(" "):
+            if len(word) > 1 and word[0] == "$" and word[1:].isdigit():
+                price = int(word[1:])
+                discounted = price * factor
+                result.append(f"${discounted:.2f}")
+            else:
+                result.append(word)
+
+        return " ".join(result)
