@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0055-jump-game) |
+| [0420-strong-password-checker](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0420-strong-password-checker) |
 ## Math
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0140-word-break-ii) |
+| [0420-strong-password-checker](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0551-student-attendance-record-i) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2288-apply-discount-to-prices](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/2288-apply-discount-to-prices) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0023-merge-k-sorted-lists) |
+| [0420-strong-password-checker](https://github.com/Nithyapriyan2007/leetcode-solution/tree/master/0420-strong-password-checker) |
 ## Merge Sort
 |  |
 | ------- |
